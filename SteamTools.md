@@ -71,6 +71,11 @@ Steam未启动模式：![image](https://github.com/pjy612/SteamManifestCache/ass
 ![image](https://github.com/pjy612/SteamManifestCache/assets/4072526/449d1936-296a-438f-8666-eb062d7b49ac)  
 ![image](https://github.com/pjy612/SteamManifestCache/assets/4072526/358d7378-e506-452a-8919-4583ac67df31)  
 然后 参考 **[密钥](DecryptionKey)** 和 **[清单](Manifest)** wiki 配置必要的项目
+***
+# 取消解锁 功能的使用方式
+上述的 所有拖拽操作，在此之前 按住 左 Ctrl，就会看到 弹出 一个 额外控制面板，在上面操作即可。  
+![image](https://github.com/pjy612/SteamManifestCache/assets/4072526/ad747bdb-0af8-41a2-8b35-89e4354a9b02)
+
 
 
 
