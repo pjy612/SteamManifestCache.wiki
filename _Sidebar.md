@@ -1,1 +1,2 @@
-## Getting Started
+## 名词介绍
+* [App 游戏](App)
