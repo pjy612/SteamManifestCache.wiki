@@ -21,29 +21,36 @@ Depot 一般用来指代 游戏 包含的 内容。
 ![image](https://github.com/pjy612/SteamManifestCache/assets/4072526/62508d47-c0db-45bb-8fe1-05d3068f0556)  
 可以看到 只有一个 depot 用来存放 游戏本体资源。
 
-* **Lies of P 匹诺曹的谎言(1627720)** 含 支持库 集成型DLC 
+* **Lies of P 匹诺曹的谎言(1627720)** 含 支持库 集成型DLC   
+地址：https://steamdb.info/app/1627720/depots/  
 ![image](https://github.com/pjy612/SteamManifestCache/assets/4072526/ad077eb7-4896-418e-8e44-8445a0c6a154)  
 可以看到 除了 本体 1627721 ，还有 228989 和 228990 两个 游戏环境支持库。  但是 并没有 包含 DLC 所对应的 depot 
 再看DLC  
+地址：https://steamdb.info/app/1627720/dlc/  
 ![image](https://github.com/pjy612/SteamManifestCache/assets/4072526/9210af8c-dba6-4f19-9ebc-6b1214440792)  
 有一个 豪华版  2325281  和一个 预购奖励  2325280 。  
 但是这两个 DLC 都没有 对应的 depot，所以是 集成型DLC，只要获取到本体 就能直接使用第三方工具进行解锁和使用。  
 
-* **Muse Dash(774171)** 含多环境本体 含带内容DLC
+* **Muse Dash(774171)** 含多环境本体 含带内容DLC  
+地址：https://steamdb.info/app/774171/depot/  
 ![image](https://github.com/pjy612/SteamManifestCache/assets/4072526/b3e6cdd8-a5a3-4dda-93c2-1635c4ff4959)  
 这个游戏 本体 有两个，分别针对不同的平台。774172 针对 windows，774173 针对苹果环境。  
 这里多出个 计划通 1055810 的 DLC，虽然 容量为0kb，但这也是 带内容的DLC。  
-这个 DLC 所关联的 depot 包含在 本体的 app 中，意思就是 能直观看到 这个 dlc 的 depot 所属于 游戏 774171。
-如果要使用第三方工具解锁，理论上就也要获取到这个 depot 对应的 清单，让 steam 加入后才能正确解锁DLC。
+这个 DLC 所关联的 depot 包含在 本体的 app 中，意思就是 能直观看到 这个 dlc 的 depot 所属于 游戏 774171。  
+如果要使用第三方工具解锁，理论上就也要获取到这个 depot 对应的 清单，让 steam 加入后才能正确解锁DLC。  
+地址：https://steamdb.info/app/774171/dlc/  
 ![image](https://github.com/pjy612/SteamManifestCache/assets/4072526/8dc94f18-c7d4-46de-895e-0a8ec6a58b4a)
 
-* **夜雀食堂(1584090)** 含多环境本体 额外DLC拓展包
+* **夜雀食堂(1584090)** 含多环境本体 额外DLC拓展包  
+地址：https://steamdb.info/app/1584090/depot/  
 ![image](https://github.com/pjy612/SteamManifestCache/assets/4072526/cd476476-f964-4103-905a-7deb1eda772b)  
+地址：https://steamdb.info/app/1584090/dlc/  
 ![image](https://github.com/pjy612/SteamManifestCache/assets/4072526/b1f28665-2bdd-4e00-9ff0-3084a90d09b7)  
 可以看到 这个游戏明明 有很多的 DLC ，但是 本体 1584090 里面的 depot 列表 只包含两个环境的 本体 资源。  
 那些DLC内容又在哪里呢？  
-随便挑一个扩展包看看 1838750 东方夜雀食堂DLC1扩展包 - 魔法森林&妖怪山
+随便挑一个扩展包看看 1838750 东方夜雀食堂DLC1扩展包 - 魔法森林&妖怪山  
+地址：https://steamdb.info/app/1838750/depot/  
 ![image](https://github.com/pjy612/SteamManifestCache/assets/4072526/4636a0b7-fe92-4eda-a3ca-cf2f2963e10b)
-1838750 这个 DLC 类型的 App 下面 有着另一个 depot 列表。
-意思就是 如果要 用第三方工具 完整解锁游戏下载的话， 要分别却上述 那些 DLC 类型的 App 里面，再分别 提取 它们拥有的 depot  
-这些全部都要 添加到解锁列表中，Steam 才会 认为 你拥有它们 并 尝试去下载。
+1838750 这个 DLC 类型的 App 下面 有着另一个 depot 列表。  
+意思就是 如果要 用第三方工具 完整解锁游戏下载的话， 要分别去上述 那些 DLC 类型的 App 里面，再分别 提取 它们拥有的 depot  
+这些 dlc 内的 depot 全部都要 添加到解锁列表中，Steam 才会 认为 你拥有它们 并 尝试去下载。
