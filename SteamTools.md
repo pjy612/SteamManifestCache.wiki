@@ -8,8 +8,12 @@ Steam未启动模式：![image](https://github.com/pjy612/SteamManifestCache/ass
 专门列出来让一些眼神不太好的用户 好好观察其中区别。  
 其中 只有 `解锁模式` 拥有 解锁游戏 和 授权D加密等 功能。  
 `正常模式` 就是 正常开启 Steam 不会有功能介入。  
+# SteamTools 启动时 弹出白色错误框
 
-***
+**把微星小飞机TMD关了！**  
+**把微星小飞机TMD关了！**  
+**把微星小飞机TMD关了！**  
+
 # 简单功能介绍
 ![image](https://github.com/pjy612/SteamManifestCache/assets/4072526/e3ff1131-698a-4f1e-93a0-9a4775ed586f)  
 
