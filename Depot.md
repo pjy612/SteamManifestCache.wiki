@@ -1,0 +1,40 @@
+Depot 一般用来指代 游戏 包含的 内容。  
+如果使用第三方工具对游戏解锁之后，发现游戏成功添加了，但运行又提示没有执行程序时。  
+一般叫这种场景为 `空包`，表示下载功能失败，需要自己补齐需要的资源。  
+
+游戏至少包含一个或多个depot，DLC不包含或包含一个depot。  
+每个 depot 对应 指定的 游戏资源。
+大多数 游戏 只有一个 depot，来存放其所有的游戏内容。  
+部分多语言支持的游戏，可能除了游戏本体外，会有 额外的 depot 来存放 各种语言包。  
+其他一些系列网游或者跨平台游戏，会有单独的 depot 来存放启动器。
+有的 游戏 会把 DLC 包含在游戏本体内，有的则会把 DLC 内容 额外放置在其 对应的 depot 中。 
+
+至于游戏具体有那些 depot ，这种信息对玩家是不可见不直观的。  
+目前需要依赖 第三方网站（steamdb） 或 在steam控制台(console tab)下使用命令 `app_info_print` 来查看。
+比如 `https://steamdb.info/app/{appid}/depots/`  
+
+***
+
+下面开始分别举例  
+* GNOSIA(1608290) 仅有本体 无支持库 无DLC
+地址：https://steamdb.info/app/1608290/depots/  
+![image](https://github.com/pjy612/SteamManifestCache/assets/4072526/62508d47-c0db-45bb-8fe1-05d3068f0556)  
+可以看到 只有一个 depot 用来存放 游戏本体资源。
+
+* Lies of P 匹诺曹的谎言(1627720) 含 支持库 集成型DLC 
+![image](https://github.com/pjy612/SteamManifestCache/assets/4072526/ad077eb7-4896-418e-8e44-8445a0c6a154)  
+可以看到 除了 本体 1627721 ，还有 228989 和 228990 两个 游戏环境支持库。  但是 并没有 包含 DLC 所对应的 depot 
+再看DLC  
+![image](https://github.com/pjy612/SteamManifestCache/assets/4072526/9210af8c-dba6-4f19-9ebc-6b1214440792)  
+有一个 豪华版  2325281  和一个 预购奖励  2325280 。  
+但是这两个 DLC 都没有 对应的 depot，所以是 集成型DLC，只要获取到本体 就能直接使用第三方工具进行解锁和使用。  
+
+* Muse Dash(774171) 含多环境本体 含带内容DLC
+![image](https://github.com/pjy612/SteamManifestCache/assets/4072526/b3e6cdd8-a5a3-4dda-93c2-1635c4ff4959)  
+这个游戏 本体 有两个，分别针对不同的平台。774172 针对 windows，774173 针对苹果环境。  
+这里多出个 计划通 1055810 的 DLC，虽然 容量为0kb，但这也是 带内容的DLC。  
+这个 DLC 所关联的 depot 包含在 本体的 app 中，意思就是 能直观看到 这个 dlc 的 depot 所属于 游戏 774171。
+如果要使用第三方工具解锁，理论上就也要获取到这个 depot 对应的 清单，让 steam 加入后才能正确解锁DLC。
+![image](https://github.com/pjy612/SteamManifestCache/assets/4072526/8dc94f18-c7d4-46de-895e-0a8ec6a58b4a)
+
+
