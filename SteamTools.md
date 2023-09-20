@@ -32,3 +32,40 @@ Steam未启动模式：![image](https://github.com/pjy612/SteamManifestCache/ass
   + 重启Steam 但是不进行解锁
 
 ***
+# 解锁游戏 功能的使用方式
+解锁的全部操作都基于`悬浮窗`，当悬浮窗处于`解锁模式`状态时，可以使用 `拖拽` 操作 进行 `手动解锁` 
+* 拖拽 appid 解锁 游戏  
+  + 拖拽 Steamdb 的 app 链接  
+    ![image](https://github.com/pjy612/SteamManifestCache/assets/4072526/aa3e0c9e-2841-47e2-ba91-bc661f8fb928)
+  + 拖拽 Steam 商店的 app 链接  
+    ![image](https://github.com/pjy612/SteamManifestCache/assets/4072526/1c7ffa91-8990-46c3-9bc6-2984791f88bf)
+  + 拖拽 Steam 商店 游戏的导航链接  
+    ![image](https://github.com/pjy612/SteamManifestCache/assets/4072526/a12a45d7-8613-4550-a98e-55a25f4dcd67)
+  + 拖拽 小黑盒 app 详情 链接  
+    ![image](https://github.com/pjy612/SteamManifestCache/assets/4072526/5c7c48ee-b8a8-496c-8fdc-174d687574c7)
+  + 拖拽 Steam 游戏库 未解锁的游戏  
+    ![image](https://github.com/pjy612/SteamManifestCache/assets/4072526/44c700fb-8e5f-45a1-b698-c26a55f290e6)
+  + **如果用户去拖拽 Steam 商店的那个购买按钮，然后说不能解锁，那他挺可怜的**  
+    ![image](https://github.com/pjy612/SteamManifestCache/assets/4072526/3f21d99e-944d-440e-a91c-710c8cf527c7)
+
+* 拖拽 dlc 列表（表格） 解锁 DLC    
+  在 steamdb 页面 切到 dlc 选项卡，然后用鼠标框选 表格中需要解锁的 项目 将其拖拽到 悬浮窗   
+  ![image](https://github.com/pjy612/SteamManifestCache/assets/4072526/3b768665-2c51-4716-aa4d-74113d569a29)  
+
+* 拖拽 dlcid 列表文件 解锁 DLC  
+  新建一个 txt 文件 里面放上 要解锁的 dlcid 一行一个  
+  ![image](https://github.com/pjy612/SteamManifestCache/assets/4072526/93cbb3bb-8954-4056-be64-2833ad0da5d5)    
+  ![image](https://github.com/pjy612/SteamManifestCache/assets/4072526/d1438963-b70c-47e0-9ae1-004d10901a56)    
+  ![image](https://github.com/pjy612/SteamManifestCache/assets/4072526/de160eb1-d9ec-457d-a2f6-88c0a8f85146)  
+
+***
+# 解锁下载 功能的使用方式
+由于 Steam 开启了清单请求代码的机制，导致目前并不能轻易获取资源清单  
+所以 SteamTools 目前不支持自动下载的功能，但是 用户可以在 自备密钥和清单的场景下，添加对 `depot` 的解锁 打到解锁下载的功能  
+在 steamdb 页面 切到 depot 选项卡，然后用鼠标框选 表格中需要解锁的 项目 将其拖拽到 悬浮窗   
+![image](https://github.com/pjy612/SteamManifestCache/assets/4072526/449d1936-296a-438f-8666-eb062d7b49ac)  
+![image](https://github.com/pjy612/SteamManifestCache/assets/4072526/358d7378-e506-452a-8919-4583ac67df31)  
+然后 参考 **[密钥](DecryptionKey)** 和 **[清单](Manifest)** wiki 配置必要的项目
+
+
+
