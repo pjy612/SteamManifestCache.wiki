@@ -15,7 +15,7 @@ Steamless github上开源的 SteamStubDRM 解包脱壳工具，可以移除 Stea
 * CLI模式 `Steamless.CLI`  
   将 game.exe 拖拽到 Steamless.CLI.exe 即可。  
 
-之后将新生成的 game.unpacked.exe 改回 game.exe 即可。  
+如果解包成功，之后将新生成的新的文件 `game.unpacked.exe`,将其名称改回 game.exe 即可尝试游玩游戏。  
 至于原来的 game.exe 爱怎么处理怎么处理，改名删除都行。   
 
 ### 额外说明
