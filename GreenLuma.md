@@ -62,13 +62,16 @@ Installation (Dedicated server):
 ![image](https://github.com/pjy612/SteamManifestCache/assets/4072526/5d985295-c049-42e6-9be1-e285b087b32c)  
 接着是 让配置 `GreenLuma_2020_x86.dll` 的全路径，一样操作    
 ![image](https://github.com/pjy612/SteamManifestCache/assets/4072526/67a07e5c-d50c-4f46-924e-736dc92b1e9c)  
-然后，就配置好。对 你没看错，GL 手动注入部分就配置好了。
+然后，就配置好。对 你没看错，GL 手动注入部分就配置好了。  
+双击 `DLLInjector.exe` 启动Steam 并 注入GL，可能会让你 选择 是使用 现有的 AppList 还是 重构 AppList，自行按需选择。  
+**注意事项：DLLInjector 只能在 Steam 关闭 和 DLLInjector 没运行的时候使用！不然会有警告提示！**  
   
 * 隐身模式 自动注入方式 `StealthMode`  
 
-将 `StealthMode` 下的 `User32.dll` 复制到 Steam 的目录。
+将 `StealthMode` 下的 `User32.dll` 复制到 Steam 的目录。  
 ![image](https://github.com/pjy612/SteamManifestCache/assets/4072526/db686aa1-e2b0-417f-b655-fccc5c5e8942)  
-然后，就配置好。对 你没看错，GL 隐身模式注入部分就配置好了。
+然后，就配置好。对 你没看错，GL 隐身模式注入部分就配置好了。   
+重新启动 Steam，GL就会开始工作。  
 
 ### 游戏解锁 和 DLC 解锁
 接下来就是配置要解锁什么游戏或DLC，这里 和 SteamTools 原理一致。  
@@ -81,9 +84,15 @@ Installation (Dedicated server):
 
   AppList 位于 Steam 所在的目录。  
 
-内容如下图所示：
+内容如下图所示：  
 ![image](https://github.com/pjy612/SteamManifestCache/assets/4072526/415cd4a3-079a-47d6-96cc-d381dbd2f3a9)  
 格式很简单，但是配置很麻烦。  
-一个 txt 文件里面配置一个 要解锁的 game 或 DLC 的 id。 id 来源参考 [游戏](App)
+一个 txt 文件里面配置 **一个** 要解锁的 game 或 DLC 的 id。 id 来源参考 [App 游戏](https://github.com/pjy612/SteamManifestCache/wiki/App)  
+一般可以在 steamdb 里面 查询 DLC 列表。   
+**注:一个txt文件里面只能放一个id,而且最多只能放不超过200个txt,多了超过的部分将不生效**  
 
-
+### 游戏解锁下载 和 DLC资源下载
+可以参考  [SteamTools 的 解锁下载 部分](https://github.com/pjy612/SteamManifestCache/wiki/SteamTools#%E8%A7%A3%E9%94%81%E4%B8%8B%E8%BD%BD-%E5%8A%9F%E8%83%BD%E7%9A%84%E4%BD%BF%E7%94%A8%E6%96%B9%E5%BC%8F)   
+和上面 操作一致 ，区别就是 要额外将 depotId 添加到 AppList 里面。  
+这样 启动后的 Steam 会认为 你拥有添加的 内容包，去尝试 检索 清单 并用密钥解锁后 下载资源。  
+参考 [密钥](https://github.com/pjy612/SteamManifestCache/wiki/DecryptionKey) 和 [清单](https://github.com/pjy612/SteamManifestCache/wiki/Manifest) wiki 配置必要的项目。
