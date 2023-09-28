@@ -93,6 +93,6 @@ Installation (Dedicated server):
 
 ### 游戏解锁下载 和 DLC资源下载
 可以参考  [SteamTools 的 解锁下载 部分](https://github.com/pjy612/SteamManifestCache/wiki/SteamTools#%E8%A7%A3%E9%94%81%E4%B8%8B%E8%BD%BD-%E5%8A%9F%E8%83%BD%E7%9A%84%E4%BD%BF%E7%94%A8%E6%96%B9%E5%BC%8F)   
-和上面 操作一致 ，区别就是 要额外将 depotId 添加到 AppList 里面。  
+和上面 `解锁游戏` 操作一致 ，区别就是 要额外将 depotId 添加到 AppList 里面。  
 这样 启动后的 Steam 会认为 你拥有添加的 内容包，去尝试 检索 清单 并用密钥解锁后 下载资源。  
 参考 [密钥](https://github.com/pjy612/SteamManifestCache/wiki/DecryptionKey) 和 [清单](https://github.com/pjy612/SteamManifestCache/wiki/Manifest) wiki 配置必要的项目。
