@@ -18,7 +18,7 @@ Steamless github上开源的 SteamStubDRM 解包脱壳工具，可以移除 Stea
 如果解包成功，之后将新生成的新的文件 `game.unpacked.exe`,将其名称改回 game.exe 即可尝试游玩游戏。  
 至于原来的 game.exe 爱怎么处理怎么处理，改名删除都行。   
 
-### 额外说明
+## 额外说明
 一般 Unreal（虚幻引擎） 的游戏，会有两个 exe， 真实目标是 `***-Win64-Shipping.exe`。  
 例如 `逸剑风云决` 根目录下的 JH.exe 并不能解包。
 实际目标是 `Wandering_Sword\Binaries\Win64\JH-Win64-Shipping.exe`
