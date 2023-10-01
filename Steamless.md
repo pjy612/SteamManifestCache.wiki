@@ -6,7 +6,9 @@ Steamless github上开源的 SteamStubDRM 解包脱壳工具，可以移除 Stea
 发现 不能运行的游戏，一般是 提示 
 
   + 错误:54  
-  + Steam error 6:0000654321  
+  + Steam error 6:00000654321      
+  ![image](https://github.com/pjy612/SteamManifestCache/assets/4072526/f93feae1-fb06-4c6e-a83e-0789d0be9535)  
+
 
 遇到类似提示时，可以尝试使用 SteamLess 对 游戏的 exe 进行脱壳解包后，将 脱壳后的文件 改回原始名称后 尝试游玩游戏。  
 
