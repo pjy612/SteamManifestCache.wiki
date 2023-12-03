@@ -11,3 +11,6 @@
 **学习用工具**
 * [Steamless](Steamless)
 * [Goldberg](Goldberg)
+
+**还原Steam**
+* [还原Steam](ResetSteam)
