@@ -1,0 +1,17 @@
+# 如何快速移除常用的解锁工具 还原Steam
+### GreenLuma  
+删除下列文件和文件夹 
+```
+  Steam\AppList  
+  Steam\user32.dll
+```
+
+### SteamTools 1.8  
+删除下列文件和文件夹  
+```
+  Steam\hid.dll  
+  Steam\config\stplug-in  
+  Steam\config\stUI   
+  Steam\config\appdata.vdf  
+```
+  
