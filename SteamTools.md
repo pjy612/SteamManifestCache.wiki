@@ -82,11 +82,11 @@ Steam未启动模式：![image](https://github.com/pjy612/SteamManifestCache/ass
 * 通过第三方入库工具入库的
 
 然后访问自己电脑的 `Steam\config\stplug-in` 目录  
-* 自己拖拽入库的
+* 自己拖拽入库的  
   打开 `Steamtools.lua` 看看，想取消的 appid 是否出现在里面，如果有则表示是通过拖拽解锁的。  
   那么 参考上述的 拖拽取消解锁。
 
-* 通过第三方入库工具入库的
+* 通过第三方入库工具入库的  
   查看一下目录内的 st 文件，删除之后重启 Steam 即可。 
  
 
