@@ -99,4 +99,4 @@ Installation (Dedicated server):
 
 ### 添加新游戏时 steam 不可见
 新版steam中GL入库的游戏不会直接显示在库中，但是可以使用 `steam://install/appid` 触发安装。  
-[入库工具 提示 入库成功后，为什么重启Steam后，Steam 中不显示 入库的游戏？](#7)
+[入库工具 提示 入库成功后，为什么重启Steam后，Steam 中不显示 入库的游戏？](https://github.com/pjy612/SteamManifestCache/discussions/7)
