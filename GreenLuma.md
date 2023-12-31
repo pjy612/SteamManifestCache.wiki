@@ -89,7 +89,8 @@ Installation (Dedicated server):
 格式很简单，但是配置很麻烦。  
 一个 txt 文件里面配置 **一个** 要解锁的 game 或 DLC 的 id。 id 来源参考 [App 游戏](https://github.com/pjy612/SteamManifestCache/wiki/App)  
 一般可以在 steamdb 里面 查询 DLC 列表。   
-**注:一个txt文件里面只能放一个id,而且最多只能放不超过200个txt,多了超过的部分将不生效**  
+**注1:一个txt文件里面只能放一个id,而且最多只能放不超过200个txt,多了超过的部分将不生效**  
+**注2:txt的序号必须连续，跳号会导致steam无法启动或解锁失效** 
 
 ### 游戏解锁下载 和 DLC资源下载
 可以参考  [SteamTools 的 解锁下载 部分](https://github.com/pjy612/SteamManifestCache/wiki/SteamTools#%E8%A7%A3%E9%94%81%E4%B8%8B%E8%BD%BD-%E5%8A%9F%E8%83%BD%E7%9A%84%E4%BD%BF%E7%94%A8%E6%96%B9%E5%BC%8F)   
