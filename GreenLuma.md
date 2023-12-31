@@ -96,3 +96,6 @@ Installation (Dedicated server):
 和上面 `解锁游戏` 操作一致 ，区别就是 要额外将 depotId 添加到 AppList 里面。  
 这样 启动后的 Steam 会认为 你拥有添加的 内容包，去尝试 检索 清单 并用密钥解锁后 下载资源。  
 参考 [密钥](https://github.com/pjy612/SteamManifestCache/wiki/DecryptionKey) 和 [清单](https://github.com/pjy612/SteamManifestCache/wiki/Manifest) wiki 配置必要的项目。
+
+### 添加新游戏时 steam 不可见
+新版steam中GL入库的游戏不会直接显示在库中，但是可以试用 `steam://install/appid` 触发。
