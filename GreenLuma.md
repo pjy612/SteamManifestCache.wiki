@@ -98,4 +98,4 @@ Installation (Dedicated server):
 参考 [密钥](https://github.com/pjy612/SteamManifestCache/wiki/DecryptionKey) 和 [清单](https://github.com/pjy612/SteamManifestCache/wiki/Manifest) wiki 配置必要的项目。
 
 ### 添加新游戏时 steam 不可见
-新版steam中GL入库的游戏不会直接显示在库中，但是可以试用 `steam://install/appid` 触发。
+新版steam中GL入库的游戏不会直接显示在库中，但是可以使用 `steam://install/appid` 触发安装。
