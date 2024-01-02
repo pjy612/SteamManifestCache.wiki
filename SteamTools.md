@@ -1,9 +1,15 @@
 # 解锁状态细节
 SteamTools 的 功能配置和开关 基本全部集成于 其悬浮窗  
 总共有三种状态：   
-解锁开启模式：![image](https://github.com/pjy612/SteamManifestCache/assets/4072526/bf503c0f-0af1-4ddc-84cf-57546d905135)    
-原始正常模式：![image](https://github.com/pjy612/SteamManifestCache/assets/4072526/07c45fd8-85ac-43b7-94d1-bb78d53de8bd)    
-Steam未启动模式：![image](https://github.com/pjy612/SteamManifestCache/assets/4072526/98899f0c-6b63-4649-9a3b-8bbd27f6866f)  
+解锁开启模式：![image](https://github.com/pjy612/SteamManifestCache/assets/4072526/bf503c0f-0af1-4ddc-84cf-57546d905135) 
+![image](https://github.com/pjy612/SteamManifestCache/assets/4072526/9e32a612-0abc-4eb2-ab70-75189f8c7642)
+    
+原始正常模式：![image](https://github.com/pjy612/SteamManifestCache/assets/4072526/07c45fd8-85ac-43b7-94d1-bb78d53de8bd) 
+![image](https://github.com/pjy612/SteamManifestCache/assets/4072526/00278c13-b529-40b5-b8df-da1205700a2b)
+    
+Steam未启动模式：![image](https://github.com/pjy612/SteamManifestCache/assets/4072526/98899f0c-6b63-4649-9a3b-8bbd27f6866f) 
+![image](https://github.com/pjy612/SteamManifestCache/assets/4072526/5eb6d558-1bb2-4b4c-bd70-5762e8ca44a8)
+  
 
 专门列出来让一些眼神不太好的用户 好好观察其中区别。  
 其中 只有 `解锁模式` 拥有 解锁游戏 和 授权D加密等 功能。  
