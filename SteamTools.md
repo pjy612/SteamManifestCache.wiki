@@ -80,7 +80,8 @@ Steam未启动模式：![image](https://github.com/pjy612/SteamManifestCache/ass
 ***
 # 取消解锁 功能的使用方式
 上述的 所有拖拽操作，在此之前 按住 左 Ctrl 再拖拽到 悬浮窗，就会看到 弹出 一个 额外控制面板，在上面操作即可。  
-![image](https://github.com/pjy612/SteamManifestCache/assets/4072526/ad747bdb-0af8-41a2-8b35-89e4354a9b02)
+![image](https://github.com/pjy612/SteamManifestCache/assets/4072526/ad747bdb-0af8-41a2-8b35-89e4354a9b02)  
+**PS. 1.8版本之后没有面板，直接提示 移除成功 或 需要移除的内容不存在**
 
 # SteamTools 1.8 之后如何取消解锁
 首先请回忆一下 要取消的游戏是通过什么方式解锁的  
