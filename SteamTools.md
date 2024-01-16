@@ -72,7 +72,7 @@ Steam未启动模式：![image](https://github.com/pjy612/SteamManifestCache/ass
 ***
 # 解锁下载 功能的使用方式
 由于 Steam 开启了清单请求代码的机制，导致目前并不能轻易获取资源清单  
-所以 SteamTools 目前不支持自动下载的功能，但是 用户可以在 自备密钥和清单的场景下，添加对 `depot` 的解锁 打到解锁下载的功能  
+所以 SteamTools 目前不支持自动下载的功能，但是 用户可以在 自备密钥和清单的场景下，添加对 `depot` 的解锁 实现解锁下载的目的  
 在 steamdb 页面 切到 depot 选项卡，然后用鼠标框选 表格中需要解锁的 项目 将其拖拽到 悬浮窗   
 ![image](https://github.com/pjy612/SteamManifestCache/assets/4072526/449d1936-296a-438f-8666-eb062d7b49ac)  
 ![image](https://github.com/pjy612/SteamManifestCache/assets/4072526/358d7378-e506-452a-8919-4583ac67df31)  
