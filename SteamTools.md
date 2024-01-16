@@ -61,10 +61,12 @@ Steam未启动模式：![image](https://github.com/pjy612/SteamManifestCache/ass
 
 * 拖拽 dlc 列表（表格） 解锁 DLC    
   在 steamdb 页面 切到 dlc 选项卡，然后用鼠标框选 表格中需要解锁的 项目 将其拖拽到 悬浮窗   
+  **PS. 请自行确认 相关DLC是否包含内容，含内容的DLC 需要密钥清单配合，盲目解锁会导致无法下载**  
   ![image](https://github.com/pjy612/SteamManifestCache/assets/4072526/3b768665-2c51-4716-aa4d-74113d569a29)  
 
 * 拖拽 dlcid 列表文件 解锁 DLC  
   新建一个 txt 文件 里面放上 要解锁的 dlcid 一行一个  
+  **PS. 请自行确认 相关DLC是否包含内容，含内容的DLC 需要密钥清单配合，盲目解锁会导致无法下载**  
   ![image](https://github.com/pjy612/SteamManifestCache/assets/4072526/93cbb3bb-8954-4056-be64-2833ad0da5d5)    
   ![image](https://github.com/pjy612/SteamManifestCache/assets/4072526/d1438963-b70c-47e0-9ae1-004d10901a56)    
   ![image](https://github.com/pjy612/SteamManifestCache/assets/4072526/de160eb1-d9ec-457d-a2f6-88c0a8f85146)  
