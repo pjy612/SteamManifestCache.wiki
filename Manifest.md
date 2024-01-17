@@ -7,6 +7,9 @@ Manifest 清单 一般指 depot 内容对应的资源清单。
 Steam 要根据清单 对内容进行 下载的话 就需要 [DecryptionKey 解锁密钥](DecryptionKey)    
 密钥 会分别在 解析清单 和 下载资源时用到。  
 
+更通俗一点的解释就是  
+**清单是BT种子，密钥是种子下载好的压缩包的解压密码。（同时密钥也是清单的解密密码，清单本身存在加密和解密两种状态）**
+
 如何查看当前所拥有的 清单是否是最新的，可以通过 steamdb 来快速查看。  
 例如
 地址：https://steamdb.info/app/1627720/depots/?branch=public
