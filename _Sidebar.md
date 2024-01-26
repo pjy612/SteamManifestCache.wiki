@@ -6,7 +6,7 @@
 
 **入库操作**  
 * [SteamTools](SteamTools)
-* [SteamTools-解锁插件(SteamTools_Plugin)
+* [SteamTools-解锁插件](SteamTools_Plugin)
 * [GreenLuma](GreenLuma)
 
 **学习用工具**
