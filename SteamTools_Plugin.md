@@ -41,6 +41,7 @@ tools 1.8 beta11+ 新增了 `setManifestid` 接口,允许在解锁插件中对 d
 * **首先请找到并删除旧的固定插件**
 * **首先请找到并删除旧的固定插件**
 * 特别是几个入库工具 或 固定插件 混用的 ！  
+
 一般可以根据 appid 筛选出 相关的 解锁插件。  
 之后 拖拽或者手动放置 新的插件 并 重启Steam生效。（不生效的可以在重启后校验下完整性）  
 当然 你要是喜欢对游戏 卸载重装 那随你。
@@ -50,4 +51,5 @@ tools 1.8 beta11+ 新增了 `setManifestid` 接口,允许在解锁插件中对 d
 # 关于 OneKey 入库时 提示 `No such file or directory`  
 * 要么是没装tools
 * 要么是遇到上面的插件问题，听人说删目录就直接把 `stplug-in` 清空了  
+
 目前看 Onekey 生成 st 需要依赖 `stplug-in` 目录里的 luapack 啥的 exe，你删掉了就重装 tools 吧
