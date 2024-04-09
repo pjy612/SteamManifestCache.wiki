@@ -16,7 +16,8 @@
 将 lua 文件 拖拽到 悬浮窗 就能生成 对应的 st。
 
 ## 如何生成 lua
-[分享游戏 永久入库 汇总(出处: SteamTools)](https://bbs.steamtools.net/forum.php?mod=viewthread&tid=8741)
+SteamTools 论坛帖子  
+[分享游戏 永久入库 汇总(出处: SteamTools)](https://bbs.steamtools.net/forum.php?mod=viewthread&tid=8741)  
 [什么是永久入库 如何制作永久入库？(出处: SteamTools)](https://bbs.steamtools.net/forum.php?mod=viewthread&tid=8753)
 
 # 关于SAI插件报错
