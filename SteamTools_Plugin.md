@@ -49,9 +49,3 @@ tools 1.8 beta11+ 新增了 `setManifestid` 接口,允许在解锁插件中对 d
 当然 你要是喜欢对游戏 卸载重装 那随你。
 
 另外 一般来说 入库工具生成的插件 是不会固定版本的，如果你自己选择固定了，那再你使用对应的工具重新入库就行。
-
-# 关于 OneKey 入库时 提示 `No such file or directory`  
-* 要么是没装tools
-* 要么是遇到上面的插件问题，听人说删目录就直接把 `stplug-in` 清空了  
-
-目前看 Onekey 生成 st 需要依赖 `stplug-in` 目录里的 luapack 啥的 exe，你删掉了就重装 tools 吧
