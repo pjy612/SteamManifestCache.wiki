@@ -98,7 +98,7 @@ Steam未启动模式：![image](https://github.com/pjy612/SteamManifestCache/ass
 * 通过第三方入库工具入库的  
   查看一下目录内的 st 文件，删除之后重启 Steam 即可。  
 
-  SAI 生成的默认解锁配置 命名规则为 `SAI_游戏ID.st` 固定版本 的命名为 `游戏ID.st`
+  SAI 生成的默认解锁配置 命名规则为 `SAI_游戏ID.st` 固定版本 的命名为 `游戏ID.st`  
   其他工具生成的 可能为 `游戏名称.st` `游戏ID.st`
 
 PS.如果你又拖拽过，又用过入库工具，那么请你别在只挑了一个方案执行后，问 “为什么还在库里？” 这样会显得很脑瘫。
