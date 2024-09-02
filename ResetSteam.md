@@ -13,5 +13,6 @@
   Steam\config\stplug-in  
   Steam\config\stUI   
   Steam\config\appdata.vdf  
+  Steam\config\appdataX.vdf  
 ```
   
