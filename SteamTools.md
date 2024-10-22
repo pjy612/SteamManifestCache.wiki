@@ -96,7 +96,7 @@ Steam未启动模式：![image](https://github.com/pjy612/SteamManifestCache/ass
   打开 `Steamtools.lua` 看看，想取消的 appid 是否出现在里面，如果有则表示是通过拖拽解锁的。  
   那么 参考上述的 拖拽取消解锁。
 
-* 云解锁
+* 云解锁  
   去云解锁上面移除游戏
 
 * 通过第三方入库工具 或 拖拽解锁插件和清单 入库的  
