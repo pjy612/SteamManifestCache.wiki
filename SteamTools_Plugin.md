@@ -19,6 +19,7 @@
 SteamTools 论坛帖子  
 [分享游戏 永久入库 汇总(出处: SteamTools)](https://bbs.steamtools.net/forum.php?mod=viewthread&tid=8741)  
 [什么是永久入库 如何制作永久入库？(出处: SteamTools)](https://bbs.steamtools.net/forum.php?mod=viewthread&tid=8753)
+[Steam入库插件提取工具 (出处: SteamTools)](https://bbs.steamtools.net/forum.php?mod=viewthread&tid=17960)
 
 # 关于SAI插件报错
 ![image](https://github.com/pjy612/SteamManifestCache/assets/4072526/1f71d2b0-91f8-49ac-9254-d0bb24840759)
