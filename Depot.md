@@ -57,3 +57,7 @@ Depot 一般用来指代 游戏 包含的 内容。
 1838750 这个 DLC 类型的 App 下面 有着另一个 depot 列表。  
 意思就是 如果要 用第三方工具 完整解锁游戏下载的话， 要分别去上述 那些 DLC 类型的 App 里面，再分别 提取 它们拥有的 depot  
 这些 dlc 内的 depot 全部都要 添加到解锁列表中，Steam 才会 认为 你拥有它们 并 尝试去下载。
+
+### 关于额外DLC拓展包补充说明，SteamDb 后期对 页面进行了更新 显示更加清晰明了，目前展示如下：  
+<img width="1004" height="763" alt="image" src="https://github.com/user-attachments/assets/d4fa4699-d79a-4586-a727-ec2c12352492" />
+
