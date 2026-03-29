@@ -22,6 +22,7 @@
 删除下列文件和文件夹  
 ```
   Steam\XInput1_4.dll
+  Steam\dwmapi.dll
   Steam\config\stplug-in
   Steam\config\depotcache
   Steam\appcache\httpcache
