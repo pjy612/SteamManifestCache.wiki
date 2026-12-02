@@ -1,3 +1,4 @@
+#Lua 函数语法
 ```lua
 --- 解锁App/Depot
 --- addappid(appid/depotid, flag, key)
