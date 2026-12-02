@@ -1,11 +1,12 @@
-#Lua 函数语法
+# Lua 函数语法
+## 仅 SteamTools 时期，最通用的函数和逻辑约定
 ```lua
 --- 解锁App/Depot
 --- addappid(appid/depotid, flag, key)
 -- 参数:
 --   id: integer        -- AppID/DepotID
---   flag: integer         -- 标志位(如 0/1) 通常 0:Depot 1:App
---   key: string           -- DecryptionKey 字符串
+--   flag: integer         -- 标志位(如 0/1) 通常 0:Depot 1:App [可省略，默认为 1 App]
+--   key: string           -- DecryptionKey 字符串 [可省略，默认无密钥]
 function addappid(appid, flag, key) end
 
 --解锁App （二选一即可）
@@ -22,7 +23,8 @@ addappid(501,0,"501 的 DecryptionKey")
 -- 参数:
 --   depotid: integer      -- DepotID
 --   manifestId: string    -- ManifestID(通常为字符串/数字串)
-function setManifestid(depotid, manifestId) end
+--   size: integer    -- ManifestSize 清单大小 (通常为字符串/数字串) [可省略，默认沿用最新清单Size] 
+function setManifestid(depotid, manifestId, size) end
 
 setManifestid(3764201,"5691830764668778509")
 ```
