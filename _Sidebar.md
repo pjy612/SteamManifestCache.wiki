@@ -8,6 +8,7 @@
 * [SteamTools](SteamTools)
 * [SteamTools-解锁插件](SteamTools_Plugin)
 * [GreenLuma](GreenLuma)
+* [Lua-函数语法](Lua)
 
 **学习用工具**
 * [Steamless](Steamless)
